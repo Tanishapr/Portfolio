@@ -5,7 +5,7 @@ import Skills from "./components/Skills";
 import Projects from "./components/Projects";
 import Experience from "./components/Experience";
 import Education from "./components/Education";
-import Approach from "./components/Approach";
+// import Approach from "./components/Approach";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
@@ -21,7 +21,7 @@ function App() {
         <Projects />
         <Experience />
         <Education />
-        <Approach />
+        {/* <Approach /> */}
         <Contact />
       </main>
 

@@ -49,8 +49,8 @@ function Hero() {
             predictive models, and practical AI solutions.
           </p>
 
-          <div className="mt-9 flex flex-wrap gap-3">
-            <a
+          {/* <div className="mt-9 flex flex-wrap gap-3"> */}
+            {/* <a
               href="#projects"
               className="group flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-medium text-black transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-white/10"
             >
@@ -69,7 +69,7 @@ function Hero() {
             >
               Download Resume
             </a>
-          </div>
+          </div> */}
 
           {/* Technologies */}
           <div className="mt-12 flex flex-wrap items-center gap-x-5 gap-y-3 text-xs text-zinc-500">
